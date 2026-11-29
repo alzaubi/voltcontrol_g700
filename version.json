@@ -1,9 +1,9 @@
 {
-  "version": "7.1.29",
-  "versionName": "7.1.29-G700",
-  "versionCode": 312,
-  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.29-g700/VoltControl-G700-7.1.29.apk",
-  "notes": "Add a Zone 1 warning that highlights open doors over the wallpaper. Add draggable TPMS and compass cluster widgets under Vehicle & Info. Restore the floating ball after updating.",
-  "sha256": "42D4845F83239BCC5BF2B5D840088A59A26DDB676B17D1D36AEC26E66668D68C",
-  "size": 35321067
+  "version": "7.1.40",
+  "versionName": "7.1.40-G700",
+  "versionCode": 323,
+  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.40-g700/VoltControl-G700-7.1.40.apk",
+  "notes": "Fix App Store installation on the G700. Remove YTV Player Pro, MediaOn, Downloader 2.0.3, and X 12.11.0 (XAPK) because they require multiple APKs.",
+  "sha256": "1326F9153F62DA1A08DA63548661227D0E9687AD28A086AC66A0C60F3E8D6406",
+  "size": 37937787
 }

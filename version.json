@@ -1,9 +1,9 @@
 {
-  "version": "7.1.22",
-  "versionName": "7.1.22-G700",
-  "versionCode": 305,
-  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.22-g700/VoltControl-G700-7.1.22.apk",
-  "notes": "Zone 1 wallpaper fills the full driver area, with a fade on the left edge to keep the factory readouts visible.",
-  "sha256": "F3F26956A81DF8E36C0A78844AF6EDD577DE33582D00C6E1A23F9CBC0DD1186C",
-  "size": 35175815
+  "version": "7.1.25",
+  "versionName": "7.1.25-G700",
+  "versionCode": 308,
+  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.25-g700/VoltControl-G700-7.1.25.apk",
+  "notes": "Zone 1 fades only around the gear and warning indicators and the lower range and battery readouts. The wallpaper stays opaque through the middle to cover the factory RPM arc. Zones 3 and 4 render across their full width.",
+  "sha256": "4533DB9C9156DD85303C0354DF276871AE4F81D38CECB706543D630C4C6CD33E",
+  "size": 35181723
 }

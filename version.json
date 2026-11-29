@@ -1,9 +1,9 @@
 {
-  "version": "7.1.26",
-  "versionName": "7.1.26-G700",
-  "versionCode": 309,
-  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.26-g700/VoltControl-G700-7.1.26.apk",
-  "notes": "Zone 1 adds a separate wallpaper fade around the factory door-open graphic. The gear and lower readout fades continue to leave the middle opaque over the factory RPM arc.",
-  "sha256": "79B2E67CA79C6361A832710BA0AA59D9BCD075D16328B2BEF2EDE2DD72501C4A",
-  "size": 35181907
+  "version": "7.1.28",
+  "versionName": "7.1.28-G700",
+  "versionCode": 311,
+  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.28-g700/VoltControl-G700-7.1.28.apk",
+  "notes": "Larger G700 gauges and a tighter wallpaper fade around the factory door-open warning in Zone 1.",
+  "sha256": "C415D528433DB412845FDF64037E4B17AE3FB98AAF8D990B9C0163159FE15705",
+  "size": 35182051
 }

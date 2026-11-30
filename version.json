@@ -1,9 +1,9 @@
 {
-  "version": "7.1.40",
-  "versionName": "7.1.40-G700",
-  "versionCode": 323,
-  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.40-g700/VoltControl-G700-7.1.40.apk",
-  "notes": "Fix App Store installation on the G700. Remove YTV Player Pro, MediaOn, Downloader 2.0.3, and X 12.11.0 (XAPK) because they require multiple APKs.",
-  "sha256": "1326F9153F62DA1A08DA63548661227D0E9687AD28A086AC66A0C60F3E8D6406",
-  "size": 37937787
+  "version": "7.1.42",
+  "versionName": "7.1.42-G700",
+  "versionCode": 325,
+  "url": "https://github.com/alzaubi/voltcontrol_g700/releases/download/v7.1.42-g700/VoltControl-G700-7.1.42.apk",
+  "notes": "VIN recovery for the G700 security screen. For the registration enabled for recovery, VOLT displays the stored Car ID before prompting for the original activation code. Test with a clean reinstall while the head unit is online.",
+  "sha256": "14E97DFD3FAE0D14CFE1B7CF7AAA1F9B870663139C0A9A7CA0C75FF67B71EAF2",
+  "size": 37940175
 }
